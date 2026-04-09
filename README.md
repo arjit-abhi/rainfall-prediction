@@ -186,5 +186,5 @@ Deploy as an API
 
 👨‍💻 Author
 
-Abhikalp Arjit Singj
+Abhikalp Arjit Singh
 Computer Science Student | Data Science | ML | Gen-AI
